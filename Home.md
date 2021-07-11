@@ -11,6 +11,10 @@ As you go you can collect items to help you.
 Select random directories. Once you beat one directory you can choose another.
 Select multiple directories to get keys to unlock more areas
 Portals that link to other areas.
+Adding attack items to fight different monsters, examples:
+    .exe - Virus Vultures - A creature that will destroy the viruses that crawled into this file!
+    .sql, other db ones - The Hasher - Hashing will improve the security of your database by preventing easy access to the contents in your database and fight off the monsters!
+   (.py, .js, .class, .java, .c, .cpp, etc.) Bug Blaster - EQUIP a debug blaster that will destroy the bugs that have sprung onto your files!
 
 Possible mechanics:
 Probe ahead
